@@ -7,6 +7,5 @@ public class NumberIsPositive {
 
     void main(String[] args) {
         System.out.println(predicate.test(-3));
-
     }
 }
