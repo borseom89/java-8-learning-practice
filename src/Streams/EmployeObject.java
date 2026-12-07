@@ -5,15 +5,15 @@ import java.util.List;
 
 public class EmployeObject {
     static void main(String[] args) {
-        Employer employer1 = new Employer(1,"Omborse","AI",155000);
-        Employer employer2 = new Employer(2,"Ovi Waghchaure","AI",130000);
-        Employer employer3 = new Employer(3,"Suraj Karad","DOC",120000);
-        Employer employer4 = new Employer(4,"Riya Raut","AI",12000);
+        Employer1 employer1 = new Employer1(1,"Omborse","AI",155000);
+        Employer1 employer2 = new Employer1(2,"Ovi Waghchaure","AI",130000);
+        Employer1 employer3 = new Employer1(3,"Suraj Karad","DOC",120000);
+        Employer1 employer4 = new Employer1(4,"Riya Raut","AI",12000);
 
-        List<Employer> employers = Arrays.asList(employer1,employer2,employer3,employer4);
+        List<Employer1> employers = Arrays.asList(employer1,employer2,employer3,employer4);
 
         long sumALL = employers.stream().filter(x -> "AI".equals(x.getDepa()))
-                .mapToLong(Employer::getSalary).sum();
+                .mapToLong(Employer1::getSalary).sum();
 
         boolean isTrue = employers.stream().anyMatch(x -> x.getSalary() >= 150000);
 
