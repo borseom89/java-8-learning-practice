@@ -16,8 +16,8 @@ public class EmployersStream {
         List<Employer> employers = Arrays.asList(employer1,employer2,employer3,employer4);
 
         List<String> newEmplyers = employers.stream()
-                .filter(x -> x.getDepa().equals("AI"))
-                .filter(x -> x.getSalary() >= 100000l)
+                .filter(x -> "AI".equals(x.getDepa()))
+                .filter(x -> x.getSalary() >= 100000l   )
                 .map(Employer::getName)
                 .sorted()
                 .collect(Collectors.toList());
@@ -26,7 +26,6 @@ public class EmployersStream {
 
     }
 }
-
 class Employer {
     private int id;
     private String name;
